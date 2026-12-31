@@ -24,3 +24,4 @@
 - 2026-12-21 11:02 UTC: Automated weekly rebuild trigger
 - 2026-12-23 17:57 UTC: Otto CVE rebuild trigger for CVE-2026-137717, CVE-2026-144714
 - 2026-12-28 11:02 UTC: Automated weekly rebuild trigger
+- 2026-12-31 17:14 UTC: Otto CVE rebuild trigger for CVE-2026-154197, CVE-2026-154739, CVE-2026-154740 (+1 more)
